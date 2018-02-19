@@ -1,0 +1,3 @@
+# Descomposición por Capas de Negocio
+Generalmente, las organizaciones están divididas por las capacidades del negocio, lo cual les permite segmentar responsabilidades con el fin de que cada segmento de la compañía se especialice, esto garantiza una mayor productividad en las áreas de la organización. Tomando como base este concepto, se puede abordar la arquitectura de microservicios desde este punto de vista.
+![Microservicios por Capacidades del Negocio](http://microservices.io/i/decompose-by-business-capability.png)
