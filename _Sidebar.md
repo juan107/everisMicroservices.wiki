@@ -2,6 +2,8 @@
   * [Microservicios](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Introducción](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Patrones](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+        * [Por Capacidad de Negocio](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+        * [Por Dominios de Negocio](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
