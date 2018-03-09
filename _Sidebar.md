@@ -3,7 +3,7 @@
   * [Microservicios](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Introducción](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Patrones](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-        * [Por Capacidad de Negocio](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+        * [Por Capacidad de Negocio](https://github.com/juan107/everisMicroservices/wiki/Descomposici%C3%B3n-por-Capacidades-de-Negocio)
         * [Por Dominios de Negocio](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Enfoques](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
     * [Estado del Arte](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
